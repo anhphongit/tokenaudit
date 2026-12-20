@@ -1,0 +1,34 @@
+{
+  "name": "tokenaudit",
+  "version": "0.1.0",
+  "description": "Local zero-API-key CLI to audit AI coding repos & JSONL logs for token waste and estimate monthly bill savings.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "tokenaudit": "./dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "ai",
+    "tokens",
+    "llm",
+    "claude",
+    "cursor",
+    "openai",
+    "cost-optimization",
+    "cli"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/bin.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "clean": "rm -rf dist dist-test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
